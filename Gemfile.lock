@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/tulibraries/funnel_cake_index.git
-  revision: fa7114945b2ba22593affa951f13c9cb42784e72
+  revision: d4cce3992788f99c7ecd625e08f768bd316cf172
   specs:
     funnel_cake_index (0.0.1)
       base64
@@ -18,7 +18,7 @@ GEM
     concurrent-ruby (1.3.8)
     csv (3.3.7)
     diff-lcs (1.6.2)
-    domain_name (0.7.20261031)
+    domain_name (0.7.20261117)
     dot-properties (0.1.4)
       bundler (>= 2.2.33)
     faraday (2.15.1)
@@ -37,12 +37,12 @@ GEM
       llhttp (~> 0.6.1)
     http-cookie (1.1.6)
       domain_name (~> 0.5)
-    httpclient (2.10.0)
+    httpclient (2.11.0)
       mutex_m
-    httpx (1.9.0)
+    httpx (1.9.2)
       http-2 (>= 1.2.0)
     io-console (0.9.4)
-    json (3.1.0)
+    json (3.2.0)
     library_stdnums (1.6.0)
     llhttp (0.6.2)
     logger (1.7.0)
